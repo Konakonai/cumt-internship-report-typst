@@ -1,0 +1,19 @@
+[package]
+name = "cumt-internship-report"
+version = "0.1.0"
+entrypoint = "lib.typ"
+authors = [
+  "Konakonai",
+  "mitsuhaaa (upstream simple-hust-report)",
+]
+license = "MIT"
+description = "A Chinese internship report template with a CUMT-style cover and clean, header-free body layout."
+repository = "https://github.com/Konakonai/cumt-internship-report-typst"
+keywords = ["cumt", "report", "internship", "university", "chinese", "template"]
+exclude = [".git", "*.pdf", "examples/build"]
+categories = ["report"]
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "thumbnail.png"
